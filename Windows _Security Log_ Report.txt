@@ -1,0 +1,23 @@
+Windows Security Logs Analysis 
+
+1.Introduction
+This project is about observing Windows Security Logs using event Viewer.
+
+2.Objective
+To understand how Windows record security-related events.
+
+3.Tool Used
+Windows Event Viewer
+
+4.Practical Steps
+1.Opened Event Viewer.
+2.Selected Windows Logs.
+3.Opened Security.
+4.Observed Event Properties.
+5.Record the Event Id.
+
+5.Conclusion
+I learned how to view and observe Windows security logs using Event Viewer.
+
+
+ 

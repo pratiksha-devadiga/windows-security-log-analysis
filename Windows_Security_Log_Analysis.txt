@@ -1,0 +1,7 @@
+project: Windows Security Log Analysis
+Tool: Windows Event Viewer
+Log Type: Security
+Event ID:LAPTOP-P36J1TCF\Pratiksha
+Observation: Security event observed
+I used windows event viewer.
+I observed windows security logs
